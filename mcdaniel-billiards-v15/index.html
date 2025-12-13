@@ -110,7 +110,8 @@
 </article>
 </div> <!-- /.cue-grid -->
 </section>
-<section aria-label="Monthly Drops" class="container commission" id="drops"><h2>Monthly Drops</h2><p>Fixed price. First come, first served. No auctions. Cues go live on drop day at the posted price—when they’re gone, they’re gone.</p><div class="two-col"><div><h3>Next Drop</h3><p><span id="next-drop-title">Loading…</span></p><p><strong>Date:</strong> <span id="next-drop-date">Loading…</span><br/><strong>Time:</strong> <span id="next-drop-time">Loading…</span> <span id="next-drop-tz"></span></p><p id="next-drop-notes"> </p><div class="cta-row"><a class="btn btn-brass" href="#join">Join the List</a> <a class="btn btn-ghost" href="drops/">View Drop Page</a></div><p>Buying policy: first completed purchase request wins. We respond in order received.</p></div><div><h3>Upcoming Cues</h3><div class="cue-grid" id="drops-preview"></div></div></div></section> <!-- /#gallery -->
+<section aria-label="Monthly Drops" class="container commission" id="drops"><h2>Monthly Drops</h2>
+  <p class="muted small"><a href="/drops/">View the full Drops page →</a></p><p>Fixed price. First come, first served. No auctions. Cues go live on drop day at the posted price—when they’re gone, they’re gone.</p><div class="two-col"><div><h3>Next Drop</h3><p><span id="next-drop-title">Loading…</span></p><p><strong>Date:</strong> <span id="next-drop-date">Loading…</span><br/><strong>Time:</strong> <span id="next-drop-time">Loading…</span> <span id="next-drop-tz"></span></p><p id="next-drop-notes"> </p><div class="cta-row"><a class="btn btn-brass" href="#join">Join the List</a> <a class="btn btn-ghost" href="drops/">View Drop Page</a></div><p>Buying policy: first completed purchase request wins. We respond in order received.</p></div><div><h3>Upcoming Cues</h3><div class="cue-grid" id="drops-preview"></div></div></div></section> <!-- /#gallery -->
 <!-- Our Story -->
 <section aria-label="Our Story" class="container heritage" id="story">
 <div class="two-col">
@@ -179,7 +180,7 @@
   <p>Get notified before each monthly cue drop. Fixed price. First come, first served. No auctions.</p>
 
   <!-- Netlify Forms: captures submissions without forcing visitors to open email -->
-  <form name="join-list" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/thanks/" class="join-form">
+  <form name="join-list" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks/" class="join-form">
     <input type="hidden" name="form-name" value="join-list" />
     <p class="join-hidden">
       <label>Don’t fill this out: <input name="bot-field" /></label>
@@ -315,5 +316,5 @@
   });
 })();
 </script>
-<script defer="True" src="assets/js/drops.js"></script></body>
+<script defer src="assets/js/drops.js"></script></body>
 </html>
