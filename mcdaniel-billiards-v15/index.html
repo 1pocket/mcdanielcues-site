@@ -173,11 +173,54 @@
 </div>
 </div>
 </section>
-<!-- Commission -->
-<section aria-label="Commission a Cue" class="container commission" id="join">
-<h2>Commission</h2>
-<p>We maintain a limited waitlist to preserve quality. Submit your interest and we’ll follow up with build options and timelines.</p>
-<a class="btn btn-brass" href="mailto:orders@mcdanielcues.com">Join the List</a>
+<!-- Join the List -->
+<section aria-label="Join the List" class="container commission" id="join">
+  <h2>Join the List</h2>
+  <p>Get notified before each monthly cue drop. Fixed price. First come, first served. No auctions.</p>
+
+  <!-- Netlify Forms: captures submissions without forcing visitors to open email -->
+  <form name="join-list" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/thanks/" class="join-form">
+    <input type="hidden" name="form-name" value="join-list" />
+    <p class="join-hidden">
+      <label>Don’t fill this out: <input name="bot-field" /></label>
+    </p>
+
+    <div class="join-grid">
+      <label>
+        Name
+        <input name="name" type="text" autocomplete="name" required />
+      </label>
+      <label>
+        Email
+        <input name="email" type="email" autocomplete="email" required />
+      </label>
+      <label>
+        Phone (optional)
+        <input name="phone" type="tel" autocomplete="tel" />
+      </label>
+      <label>
+        Location (optional)
+        <input name="location" type="text" placeholder="City, State" />
+      </label>
+    </div>
+
+    <label>
+      What are you looking for? (optional)
+      <textarea name="interest" rows="3" placeholder="Example: ebony 4-pointer, ivory joint, etc."></textarea>
+    </label>
+
+    <label class="join-consent">
+      <input name="consent" type="checkbox" required />
+      I agree to receive emails about McDaniel cue drops and availability. Unsubscribe anytime.
+    </label>
+
+    <div class="cta-row">
+      <button class="btn btn-brass" type="submit">Join the List</button>
+      <a class="btn btn-ghost" href="#drops">See Upcoming Drops</a>
+    </div>
+
+    <p class="join-note">We don’t spam. We use this list only for drop notifications and occasional shop updates.</p>
+  </form>
 </section>
 <!-- Footer -->
 <footer>
