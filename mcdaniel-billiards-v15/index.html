@@ -1,248 +1,207 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>McDaniel Billiards & Classic Cues LLC</title>
-
-  <!-- Favicon / badge -->
-  <link rel="icon" href="assets/img/mc-badge.svg"/>
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="assets/css/style.css"/>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Crimson+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>McDaniel Billiards &amp; Classic Cues LLC</title>
+<!-- Favicon / badge -->
+<link href="assets/img/mc-badge.svg" rel="icon"/>
+<!-- Styles -->
+<link href="assets/css/style.css" rel="stylesheet"/><link href="assets/css/drops.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&amp;family=Crimson+Pro:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
 </head>
 <body id="top">
-  <!-- Header -->
-  <header class="site-header">
-    <div class="container nav">
-      <a class="brand" href="#top" aria-label="McDaniel Billiards & Classic Cues LLC">
-        <img src="assets/img/mc-badge.svg" alt="MC monogram" class="crest" width="40" height="40">
-        <span class="brandline">McDaniel Billiards & Classic Cues LLC</span>
-      </a>
-
-      <nav class="primary-nav" aria-label="Primary">
-        <a href="#join">Join the List</a>
-        <a href="#story">Our Story</a>
-        <a href="#heritage">Heritage</a>
-        <a href="#team">Meet Our Team</a>
-        <a href="#contact">Contact Us</a>
-      </nav>
-    </div>
-  </header>
-
-  <!-- Hero (background image is set in CSS on .hero) -->
-  <section id="hero" class="hero" aria-label="Hero">
-    <div class="container hero-copy">
-      <p class="overline">When Only the Best Will Do</p>
-      <h1>Hand-built cues by Bill McDaniel</h1>
-      <p class="sub">Legendary fit, finish, and playability — each cue carefully crafted in Jackson, Tennessee.</p>
-      <div class="cta-row">
-        <a class="btn btn-brass" href="#join">Join the List</a>
-        <a class="btn btn-ghost" href="#gallery">View Gallery</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Featured Gallery -->
-<section id="gallery" class="featured container" aria-label="Featured Cues">
-  <h2>Featured Cues</h2>
-
-  <div class="cue-grid">
-    <!-- Cue 1 -->
+<!-- Header -->
+<header class="site-header">
+<div class="container nav">
+<a aria-label="McDaniel Billiards &amp; Classic Cues LLC" class="brand" href="#top">
+<img alt="MC monogram" class="crest" height="40" src="assets/img/mc-badge.svg" width="40"/>
+<span class="brandline">McDaniel Billiards &amp; Classic Cues LLC</span>
+</a>
+<nav aria-label="Primary" class="primary-nav">
+<a href="#join">Join the List</a> <a href="#drops">Monthly Drops</a>
+<a href="#story">Our Story</a>
+<a href="#heritage">Heritage</a>
+<a href="#team">Meet Our Team</a>
+<a href="#contact">Contact Us</a>
+</nav>
+</div>
+</header>
+<!-- Hero (background image is set in CSS on .hero) -->
+<section aria-label="Hero" class="hero" id="hero">
+<div class="container hero-copy">
+<p class="overline">When Only the Best Will Do</p>
+<h1>Hand-built cues by Bill McDaniel</h1>
+<p class="sub">Legendary fit, finish, and playability — each cue carefully crafted in Jackson, Tennessee.</p>
+<div class="cta-row">
+<a class="btn btn-brass" href="#join">Join the List</a>
+<a class="btn btn-ghost" href="#gallery">View Gallery</a> <a class="btn btn-ghost" href="#drops">Monthly Drops</a>
+</div>
+</div>
+</section>
+<!-- Featured Gallery -->
+<section aria-label="Featured Cues" class="featured container" id="gallery">
+<h2>Featured Cues</h2>
+<div class="cue-grid">
+<!-- Cue 1 -->
 <!-- Cue: ZAM Ebony & BEM — Lazy Z -->
 <article class="cue-card" data-gallery="zam-bem">
-  <h3 class="cue-title">ZAM Ebony &amp; BEM — Lazy Z</h3>
-
-  <!-- Featured (main) image -->
-  <button class="cue-main" data-index="0" aria-label="Open gallery: ZAM Ebony & BEM — Lazy Z">
-    <img
-      src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_full.jpg"
-      alt="ZAM Ebony & BEM — full view (featured)"
-    >
-  </button>
-
-  <!-- Thumbnails shown under the main image (pick your four favorites) -->
-  <div class="cue-thumbs">
-    <button data-index="1" aria-label="Whole cue">
-      <img src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_whole.jpg" alt="">
-    </button>
-    <button data-index="2" aria-label="Butt detail">
-      <img src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_butt.jpg" alt="">
-    </button>
-    <button data-index="3" aria-label="Points close">
-      <img src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_points_close.jpg" alt="">
-    </button>
-    <button data-index="4" aria-label="Points detail">
-      <img src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_points_detail.jpg" alt="">
-    </button>
-  </div>
-
-  <!-- Lightbox image list (order matters; first should match the featured image) -->
-  <template class="cue-images">
-    <img src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_full.jpg" alt="Full view">
-    <img src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_whole.jpg" alt="Whole cue">
-    <img src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_butt.jpg" alt="Butt detail">
-    <img src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_points_close.jpg" alt="Points close">
-    <img src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_points_detail.jpg" alt="Points detail">
-    <img src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_butt_alt.jpg" alt="Butt detail (alt)">
-    <img src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_shafts.jpg" alt="Shafts">
-  </template>
+<h3 class="cue-title">ZAM Ebony &amp; BEM — Lazy Z</h3>
+<!-- Featured (main) image -->
+<button aria-label="Open gallery: ZAM Ebony &amp; BEM — Lazy Z" class="cue-main" data-index="0">
+<img alt="ZAM Ebony &amp; BEM — full view (featured)" src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_full.jpg"/>
+</button>
+<!-- Thumbnails shown under the main image (pick your four favorites) -->
+<div class="cue-thumbs">
+<button aria-label="Whole cue" data-index="1">
+<img alt="" src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_whole.jpg"/>
+</button>
+<button aria-label="Butt detail" data-index="2">
+<img alt="" src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_butt.jpg"/>
+</button>
+<button aria-label="Points close" data-index="3">
+<img alt="" src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_points_close.jpg"/>
+</button>
+<button aria-label="Points detail" data-index="4">
+<img alt="" src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_points_detail.jpg"/>
+</button>
+</div>
+<!-- Lightbox image list (order matters; first should match the featured image) -->
+<template class="cue-images">
+<img alt="Full view" src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_full.jpg"/>
+<img alt="Whole cue" src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_whole.jpg"/>
+<img alt="Butt detail" src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_butt.jpg"/>
+<img alt="Points close" src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_points_close.jpg"/>
+<img alt="Points detail" src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_points_detail.jpg"/>
+<img alt="Butt detail (alt)" src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_butt_alt.jpg"/>
+<img alt="Shafts" src="assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_shafts.jpg"/>
+</template>
 </article>
-
-
-   
-
 <!-- Cue 2: HS cue -->
 <article class="cue-card" data-gallery="hs-cue">
-  <!-- (Title hidden via CSS below, so you can keep or delete this line) -->
-  <h3 class="cue-title">HS — Ebony / Lazy Z</h3>
-
-  <!-- Featured image -->
-  <button class="cue-main" data-index="0" aria-label="Open gallery: HS cue">
-    <img
-      src="assets/img/mcdaniel_cues_all/hs_cue/hs_points.jpg"
-      alt="HS cue — points (featured)"
-    >
-  </button>
-
-  <!-- Thumbs -->
-  <div class="cue-thumbs">
-    <button data-index="1" aria-label="Whole cue">
-      <img src="assets/img/mcdaniel_cues_all/hs_cue/hs_whole.jpg" alt="">
-    </button>
-    <button data-index="2" aria-label="Butt detail">
-      <img src="assets/img/mcdaniel_cues_all/hs_cue/hs_butt.jpg" alt="">
-    </button>
-    <button data-index="3" aria-label="Points close">
-      <img src="assets/img/mcdaniel_cues_all/hs_cue/hs_points_close.jpg" alt="">
-      <button data-index="4" aria-label="Joint">
-      <img src="assets/img/mcdaniel_cues_all/hs_cue/hs_cue_joint.jpg" alt="">
-  </div>
-
-  <!-- Lightbox sequence (first = featured) -->
-  <template class="cue-images">
-    <img src="assets/img/mcdaniel_cues_all/hs_cue/hs_points.jpg" alt="Points">
-    <img src="assets/img/mcdaniel_cues_all/hs_cue/hs_whole.jpg" alt="Whole cue">
-    <img src="assets/img/mcdaniel_cues_all/hs_cue/hs_butt.jpg" alt="Butt detail">
-    <img src="assets/img/mcdaniel_cues_all/hs_cue/hs_points_close.jpg" alt="Points close">
-    <img src="assets/img/mcdaniel_cues_all/hs_cue/hs_cue_joint.jpg" alt="Joint close">
-   
-  </template>
+<!-- (Title hidden via CSS below, so you can keep or delete this line) -->
+<h3 class="cue-title">HS — Ebony / Lazy Z</h3>
+<!-- Featured image -->
+<button aria-label="Open gallery: HS cue" class="cue-main" data-index="0">
+<img alt="HS cue — points (featured)" src="assets/img/mcdaniel_cues_all/hs_cue/hs_points.jpg"/>
+</button>
+<!-- Thumbs -->
+<div class="cue-thumbs">
+<button aria-label="Whole cue" data-index="1">
+<img alt="" src="assets/img/mcdaniel_cues_all/hs_cue/hs_whole.jpg"/>
+</button>
+<button aria-label="Butt detail" data-index="2">
+<img alt="" src="assets/img/mcdaniel_cues_all/hs_cue/hs_butt.jpg"/>
+</button>
+<button aria-label="Points close" data-index="3">
+<img alt="" src="assets/img/mcdaniel_cues_all/hs_cue/hs_points_close.jpg"/>
+<button aria-label="Joint" data-index="4">
+<img alt="" src="assets/img/mcdaniel_cues_all/hs_cue/hs_cue_joint.jpg"/>
+</button></button></div>
+<!-- Lightbox sequence (first = featured) -->
+<template class="cue-images">
+<img alt="Points" src="assets/img/mcdaniel_cues_all/hs_cue/hs_points.jpg"/>
+<img alt="Whole cue" src="assets/img/mcdaniel_cues_all/hs_cue/hs_whole.jpg"/>
+<img alt="Butt detail" src="assets/img/mcdaniel_cues_all/hs_cue/hs_butt.jpg"/>
+<img alt="Points close" src="assets/img/mcdaniel_cues_all/hs_cue/hs_points_close.jpg"/>
+<img alt="Joint close" src="assets/img/mcdaniel_cues_all/hs_cue/hs_cue_joint.jpg"/>
+</template>
 </article>
-
-  </div>          <!-- /.cue-grid -->
-</section>        <!-- /#gallery -->
-
-  <!-- Our Story -->
-  <section id="story" class="container heritage" aria-label="Our Story">
-    <div class="two-col">
-      <div>
-        <h2>Our Story</h2>
-
-        <h3>Beginnings in Jackson, Tennessee</h3>
-        <p>Bill McDaniel grew up around the game. His family owned <em>McDaniel Amusements</em>, operating pool tables throughout Jackson, Tennessee. While his father serviced the equipment, young Bill stacked pop-bottle crates around the table just to reach — and started winning. By the 1960s and early ’70s he was a regular tournament player, studying what the best competitors were using and how their cues felt.</p>
-
-        <h3>From Player to Maker</h3>
-        <p>After earning a business degree, Bill combined his education, artistic eye, and love of billiards to pursue cue making. Early on he spoke with <strong>George Balabushka</strong>, whose guidance helped set his direction. Bill later became close with <strong>Tim Scruggs</strong>, eventually partnering in Tim’s shop. His first cues echoed Balabushka—short-splice four-pointers with veneers—before evolving into the recognizable McDaniel language: meticulous inlays, clean ringwork, and a uniquely lively hit.</p>
-
-        <h3>Logos, Joints &amp; Innovations</h3>
-        <p>Bill introduced the stylized <strong>MC</strong> and shark logos and, by request, hand-signed special cues. He has long favored the classic <strong>5/16-14 piloted joint</strong> and in 1993 invented a <strong>shock-absorbing ring</strong> beneath stainless joints—wood never touches steel—aimed at delivering an ivory-like feel. Options also include a <strong>3/8-11 flat-faced joint</strong> in steel, phenolic, or ivory. By 1994 he’d adopted CNC—well ahead of the curve—refining both design and repeatable precision through the late ’90s and early 2000s.</p>
-
-        <h3>Peers &amp; Provenance</h3>
-        <p>Collectors who love <strong>Scruggs</strong> and <strong>Tony “Black Boar” Scianella</strong> often appreciate McDaniel’s blend of engineering and elegance. The cues sit comfortably among that rarified company—built to be played, finished to be collected.</p>
-
-        <h3>The Baltimore Bullet</h3>
-        <p><strong>Fact, not folklore:</strong> the famed <em>Baltimore Bullet</em> cue was <em>built by Bill for the production</em> and <em>used in the movie</em>—not a later tribute. It remains one of the most recognizable on-screen cues and a testament to Bill’s reputation beyond the tournament floor.</p>
-
-        <h3>Retirement, Reflection &amp; Rebirth</h3>
-        <p>Health challenges and an opportunity to sell the shop led Bill to step back in the mid-2000s. After more than a decade of retirement—though never far from thinking about cues—his passion found a new chapter.</p>
-
-        <h3>Chase Channell &amp; the Return</h3>
-        <p><strong>Chase Channell</strong>, a West Virginia native and competitive player turned automotive executive, kept the cue flame alive as a collector searching for “the perfect hit.” Though misinformation once suggested Bill had passed, Chase learned the truth and put out a local radio call in Jackson hoping to meet him. Luck obliged: the two met for lunch at Logan’s on <strong>December 14, 2016</strong> and immediately hit it off. Games of one-pocket, long conversations about what makes a cue a true instrument, and Chase’s own woodworking background (inspired by his grandfather, master pattern-maker <em>Harry Kepner</em>) set the stage.</p>
-
-        <p>In <strong>2019</strong> they bought their first lathe and began the careful revival of McDaniel cue-making—sharing progress with the community ever since. Join the conversation in our Facebook group: <a href="https://www.facebook.com/groups/mcdanielcue" target="_blank" rel="noopener">Bill McDaniel Custom Cue</a>.</p>
-      </div>
-
-      <div class="quote">“I build cues to be <em>played</em> — and to be treasured.”</div>
-    </div>
-  </section>
-
-  <!-- Heritage -->
-  <section id="heritage" class="container commission" aria-label="Heritage">
-    <h2>Heritage</h2>
-    <p>From Balabushka’s influence to modern CNC precision, McDaniel cues blend tradition and innovation with an unmistakable feel.</p>
-  </section>
-
-  <!-- Meet Our Team -->
-  <section id="team" class="section team" aria-label="Meet Our Team">
-    <div class="container">
-      <header class="section-head">
-        <h2>Meet Our Team</h2>
-        <p class="section-sub">The hands, eyes, and heritage behind every McDaniel cue.</p>
-      </header>
-
-      <div class="team-grid">
-        <article class="member">
-          <img class="portrait" src="assets/img/team/bill-mcdaniel.jpg" alt="Bill McDaniel, Master Cue Maker" loading="lazy" width="640" height="800">
-          <div class="member-body">
-            <h3 class="name">Bill McDaniel</h3>
-            <p class="role">Master Cue Maker</p>
-            <p class="bio">
+</div> <!-- /.cue-grid -->
+</section>
+<section aria-label="Monthly Drops" class="container commission" id="drops"><h2>Monthly Drops</h2><p>Fixed price. First come, first served. No auctions. Cues go live on drop day at the posted price—when they’re gone, they’re gone.</p><div class="two-col"><div><h3>Next Drop</h3><p><span id="next-drop-title">Loading…</span></p><p><strong>Date:</strong> <span id="next-drop-date">Loading…</span><br/><strong>Time:</strong> <span id="next-drop-time">Loading…</span> <span id="next-drop-tz"></span></p><p id="next-drop-notes"> </p><div class="cta-row"><a class="btn btn-brass" href="#join">Join the List</a> <a class="btn btn-ghost" href="drops/">View Drop Page</a></div><p>Buying policy: first completed purchase request wins. We respond in order received.</p></div><div><h3>Upcoming Cues</h3><div class="cue-grid" id="drops-preview"></div></div></div></section> <!-- /#gallery -->
+<!-- Our Story -->
+<section aria-label="Our Story" class="container heritage" id="story">
+<div class="two-col">
+<div>
+<h2>Our Story</h2>
+<h3>Beginnings in Jackson, Tennessee</h3>
+<p>Bill McDaniel grew up around the game. His family owned <em>McDaniel Amusements</em>, operating pool tables throughout Jackson, Tennessee. While his father serviced the equipment, young Bill stacked pop-bottle crates around the table just to reach — and started winning. By the 1960s and early ’70s he was a regular tournament player, studying what the best competitors were using and how their cues felt.</p>
+<h3>From Player to Maker</h3>
+<p>After earning a business degree, Bill combined his education, artistic eye, and love of billiards to pursue cue making. Early on he spoke with <strong>George Balabushka</strong>, whose guidance helped set his direction. Bill later became close with <strong>Tim Scruggs</strong>, eventually partnering in Tim’s shop. His first cues echoed Balabushka—short-splice four-pointers with veneers—before evolving into the recognizable McDaniel language: meticulous inlays, clean ringwork, and a uniquely lively hit.</p>
+<h3>Logos, Joints &amp; Innovations</h3>
+<p>Bill introduced the stylized <strong>MC</strong> and shark logos and, by request, hand-signed special cues. He has long favored the classic <strong>5/16-14 piloted joint</strong> and in 1993 invented a <strong>shock-absorbing ring</strong> beneath stainless joints—wood never touches steel—aimed at delivering an ivory-like feel. Options also include a <strong>3/8-11 flat-faced joint</strong> in steel, phenolic, or ivory. By 1994 he’d adopted CNC—well ahead of the curve—refining both design and repeatable precision through the late ’90s and early 2000s.</p>
+<h3>Peers &amp; Provenance</h3>
+<p>Collectors who love <strong>Scruggs</strong> and <strong>Tony “Black Boar” Scianella</strong> often appreciate McDaniel’s blend of engineering and elegance. The cues sit comfortably among that rarified company—built to be played, finished to be collected.</p>
+<h3>The Baltimore Bullet</h3>
+<p><strong>Fact, not folklore:</strong> the famed <em>Baltimore Bullet</em> cue was <em>built by Bill for the production</em> and <em>used in the movie</em>—not a later tribute. It remains one of the most recognizable on-screen cues and a testament to Bill’s reputation beyond the tournament floor.</p>
+<h3>Retirement, Reflection &amp; Rebirth</h3>
+<p>Health challenges and an opportunity to sell the shop led Bill to step back in the mid-2000s. After more than a decade of retirement—though never far from thinking about cues—his passion found a new chapter.</p>
+<h3>Chase Channell &amp; the Return</h3>
+<p><strong>Chase Channell</strong>, a West Virginia native and competitive player turned automotive executive, kept the cue flame alive as a collector searching for “the perfect hit.” Though misinformation once suggested Bill had passed, Chase learned the truth and put out a local radio call in Jackson hoping to meet him. Luck obliged: the two met for lunch at Logan’s on <strong>December 14, 2016</strong> and immediately hit it off. Games of one-pocket, long conversations about what makes a cue a true instrument, and Chase’s own woodworking background (inspired by his grandfather, master pattern-maker <em>Harry Kepner</em>) set the stage.</p>
+<p>In <strong>2019</strong> they bought their first lathe and began the careful revival of McDaniel cue-making—sharing progress with the community ever since. Join the conversation in our Facebook group: <a href="https://www.facebook.com/groups/mcdanielcue" rel="noopener" target="_blank">Bill McDaniel Custom Cue</a>.</p>
+</div>
+<div class="quote">“I build cues to be <em>played</em> — and to be treasured.”</div>
+</div>
+</section>
+<!-- Heritage -->
+<section aria-label="Heritage" class="container commission" id="heritage">
+<h2>Heritage</h2>
+<p>From Balabushka’s influence to modern CNC precision, McDaniel cues blend tradition and innovation with an unmistakable feel.</p>
+</section>
+<!-- Meet Our Team -->
+<section aria-label="Meet Our Team" class="section team" id="team">
+<div class="container">
+<header class="section-head">
+<h2>Meet Our Team</h2>
+<p class="section-sub">The hands, eyes, and heritage behind every McDaniel cue.</p>
+</header>
+<div class="team-grid">
+<article class="member">
+<img alt="Bill McDaniel, Master Cue Maker" class="portrait" height="800" loading="lazy" src="assets/img/team/bill-mcdaniel.jpg" width="640"/>
+<div class="member-body">
+<h3 class="name">Bill McDaniel</h3>
+<p class="role">Master Cue Maker</p>
+<p class="bio">
               A lifelong player and craftsman, Bill blends traditional handwork with exacting tolerances.
               Every cue is voiced for balance, feel, and longevity—one at a time, in Jackson, Tennessee.
             </p>
-          </div>
-        </article>
-
-        <article class="member">
-          <img class="portrait" src="assets/img/team/chase-channell.jpg" alt="Chase Channell, Operations Director" loading="lazy" width="640" height="800">
-          <div class="member-body">
-            <h3 class="name">Chase Channell</h3>
-            <p class="role">Operations Director</p>
-            <p class="bio">
+</div>
+</article>
+<article class="member">
+<img alt="Chase Channell, Operations Director" class="portrait" height="800" loading="lazy" src="assets/img/team/chase-channell.jpg" width="640"/>
+<div class="member-body">
+<h3 class="name">Chase Channell</h3>
+<p class="role">Operations Director</p>
+<p class="bio">
               Stewarding the McDaniel legacy, Chase oversees operations, customer experience, and
               commissions—ensuring every build meets our standard: When Only the Best Will Do.
             </p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Commission -->
-  <section id="join" class="container commission" aria-label="Commission a Cue">
-    <h2>Commission</h2>
-    <p>We maintain a limited waitlist to preserve quality. Submit your interest and we’ll follow up with build options and timelines.</p>
-    <a class="btn btn-brass" href="mailto:orders@mcdanielcues.com">Join the List</a>
-  </section>
-
-  <!-- Footer -->
- <footer>
-  <div class="footer-container">
-    <div class="footer-left">
-      <img src="assets/img/mc-badge.svg" alt="MC Logo" class="footer-logo">
-      <span class="brand">McDaniel Billiards &amp; Classic Cues LLC</span>
-    </div>
-    <div class="footer-right">
-      <p>2000 N Highland Ave, Jackson, TN 38305</p>
-      <p><a href="tel:+17312349797">(731) 234-9797</a></p>
-      <p><a href="mailto:chase@mcdanielcues.com">chase@mcdanielcues.com</a></p>
-      <p class="copyright">© McDaniel Billiards &amp; Classic Cues LLC • All Rights Reserved</p>
-    </div>
-  </div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Commission -->
+<section aria-label="Commission a Cue" class="container commission" id="join">
+<h2>Commission</h2>
+<p>We maintain a limited waitlist to preserve quality. Submit your interest and we’ll follow up with build options and timelines.</p>
+<a class="btn btn-brass" href="mailto:orders@mcdanielcues.com">Join the List</a>
+</section>
+<!-- Footer -->
+<footer>
+<div class="footer-container">
+<div class="footer-left">
+<img alt="MC Logo" class="footer-logo" src="assets/img/mc-badge.svg"/>
+<span class="brand">McDaniel Billiards &amp; Classic Cues LLC</span>
+</div>
+<div class="footer-right">
+<p>2000 N Highland Ave, Jackson, TN 38305</p>
+<p><a href="tel:+17312349797">(731) 234-9797</a></p>
+<p><a href="mailto:chase@mcdanielcues.com">chase@mcdanielcues.com</a></p>
+<p class="copyright">© McDaniel Billiards &amp; Classic Cues LLC • All Rights Reserved</p>
+</div>
+</div>
 </footer>
-
-
-  <!-- Lightbox container (added) -->
-  <div class="lb" id="lightbox" hidden aria-modal="true" role="dialog">
-    <img class="lb-img" alt="Expanded cue">
-    <button class="lb-close" aria-label="Close">×</button>
-    <button class="lb-prev" aria-label="Previous">‹</button>
-    <button class="lb-next" aria-label="Next">›</button>
-  </div>
-
-  <!-- Scripts -->
+<!-- Lightbox container (added) -->
+<div aria-modal="true" class="lb" hidden="" id="lightbox" role="dialog">
+<img alt="Expanded cue" class="lb-img"/>
+<button aria-label="Close" class="lb-close">×</button>
+<button aria-label="Previous" class="lb-prev">‹</button>
+<button aria-label="Next" class="lb-next">›</button>
+</div>
+<!-- Scripts -->
 <script>
 (function(){
   const lb = document.getElementById('lightbox');
@@ -313,6 +272,5 @@
   });
 })();
 </script>
-
-</body>
+<script defer="True" src="assets/js/drops.js"></script></body>
 </html>
