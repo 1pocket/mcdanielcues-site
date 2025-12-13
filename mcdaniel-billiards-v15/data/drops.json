@@ -1,0 +1,36 @@
+{
+  "policy": "Fixed price. First come, first served. No auctions.",
+  "nextDrop": {
+    "title": "Next Monthly Drop",
+    "date": "TBD",
+    "time": "TBD",
+    "timezone": "CT",
+    "notes": "We\u2019ll post the exact cue list and drop time here as soon as they\u2019re finalized."
+  },
+  "cues": [
+    {
+      "id": "example-1",
+      "name": "Example Cue \u2014 Ebony / Lazy Z",
+      "price": "$TBD",
+      "status": "upcoming",
+      "image": "assets/img/mcdaniel_cues_all/cue6_zam_bem_lazyz/zam_bem_full.jpg",
+      "highlights": [
+        "Hand-built in Jackson, Tennessee",
+        "Fixed price / first-come, first-served",
+        "Request-to-buy handled in order received"
+      ]
+    },
+    {
+      "id": "example-2",
+      "name": "Example Cue \u2014 HS (Ebony)",
+      "price": "$TBD",
+      "status": "upcoming",
+      "image": "assets/img/mcdaniel_cues_all/hs_cue/hs_whole.jpg",
+      "highlights": [
+        "More details coming soon",
+        "Join the list for drop notifications"
+      ]
+    }
+  ],
+  "archive": []
+}
