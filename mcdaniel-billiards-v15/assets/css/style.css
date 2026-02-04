@@ -865,4 +865,91 @@ footer {
 /* Optional: a bit of breathing room from the footer side too */
 footer { padding-top: 24px !important; }
 
+/* === NAV CTA BUTTON === */
+.primary-nav .nav-cta {
+  background: var(--brass);
+  color: var(--brass-ink);
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-weight: 700;
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+.primary-nav .nav-cta:hover {
+  background: var(--brass);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(179,147,90,0.3);
+}
 
+/* === FORM STYLING === */
+.join-form label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+.join-form input,
+.join-form textarea {
+  width: 100%;
+  background: var(--panel);
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  padding: 12px 14px;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 15px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.join-form input:focus,
+.join-form textarea:focus {
+  outline: none;
+  border-color: var(--brass);
+  box-shadow: 0 0 0 3px rgba(179,147,90,0.15);
+}
+.join-form input::placeholder,
+.join-form textarea::placeholder {
+  color: #666;
+}
+.join-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 16px;
+}
+@media (max-width: 600px) {
+  .join-grid { grid-template-columns: 1fr; }
+}
+.join-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--muted);
+  margin: 16px 0;
+}
+.join-consent input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+.join-note {
+  font-size: 13px;
+  color: #777;
+  margin-top: 12px;
+}
+.join-hidden { display: none; }
+
+/* === DROPS SECTION POLISH === */
+#drops h3 {
+  font-family: "Crimson Pro", serif;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+#drops .two-col {
+  gap: 32px;
+}
+#next-drop-date {
+  font-size: 18px;
+  color: var(--ink);
+}
