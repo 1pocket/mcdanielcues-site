@@ -450,6 +450,21 @@ main, .page,
   color: var(--ink);
 }
 
+/* ===== Contact Section ===== */
+.contact-info {
+  text-align: center;
+  font-size: 18px;
+  line-height: 2;
+}
+.contact-info a {
+  color: var(--brass);
+  text-decoration: none;
+  font-weight: 600;
+}
+.contact-info a:hover {
+  color: var(--ink);
+}
+
 /* ===== Footer ===== */
 .footer-logo {
   height: 36px;
