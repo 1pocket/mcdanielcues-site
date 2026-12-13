@@ -1,130 +1,317 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>Our Story — McDaniel Cues</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Crimson+Pro:wght@400;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root{--bg:#0b0b0c;--bg-soft:#121214;--ink:#f2f2f2;--muted:#cfcfcf;--accent:#b48a62;--grid:1200px}
-    *{box-sizing:border-box}
-    html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial}
-    a{color:inherit;text-decoration:none}
-    .container{max-width:var(--grid);margin:0 auto;padding:0 20px}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Story | McDaniel Cues</title>
+  <meta name="description" content="The story of master cue maker Bill McDaniel of Jackson, Tennessee, from tournament player to respected cue maker, and the partnership bringing McDaniel cues back into production.">
+  <link rel="canonical" href="https://mcdanielcues.com/our-story">
+  <meta name="theme-color" content="#0b0b0b">
 
-    /* Shared header/nav (matches index.html) */
-    header{position:sticky;top:0;z-index:50;backdrop-filter:saturate(140%) blur(8px);
-      background:linear-gradient(180deg,rgba(11,11,12,.9),rgba(11,11,12,.6));border-bottom:1px solid rgba(255,255,255,.06)}
-    .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-    .brand{display:flex;align-items:center;gap:10px;font-weight:700}
-    .brand img{width:28px;height:28px;border-radius:6px;display:block}
-    nav ul{list-style:none;display:flex;gap:28px;margin:0;padding:0}
-    nav a{font-weight:600;letter-spacing:.02em;opacity:.92;color:var(--ink);padding:8px 2px;border-bottom:2px solid transparent;transition:border-color .2s,opacity .2s}
-    nav a:hover,nav a.active{border-color:var(--accent);opacity:1}
-    nav a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
-    .cta{padding:10px 16px;border-radius:999px;background:var(--accent);color:#121214;font-weight:700}
+  <!-- Social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="McDaniel Cues">
+  <meta property="og:title" content="Our Story | McDaniel Cues">
+  <meta property="og:description" content="The story of master cue maker Bill McDaniel of Jackson, Tennessee, from tournament player to respected cue maker, and the partnership bringing McDaniel cues back into production.">
+  <meta property="og:url" content="https://mcdanielcues.com/our-story">
+  <meta property="og:image" content="https://mcdanielcues.com/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="McDaniel Cues: a bird’s-eye maple cue forearm with ebony points and diamond inlays">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
 
-    /* Page layout */
-    main{padding:80px 0}
-    h1,h2,h3{font-family:"Crimson Pro",serif}
-    .lede{color:var(--muted);max-width:70ch;margin-top:6px}
-    .section{margin-top:36px}
-    .twocol{display:grid;grid-template-columns:1fr 420px;gap:36px}
-    .section p{max-width:75ch;line-height:1.7;color:#cfcfcf}
-    .panel{background:var(--bg-soft);border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:18px}
-    figure{margin:0}
-    figure img{width:100%;height:auto;border-radius:12px;object-fit:cover}
-    figcaption{color:#cfcfcf;font-size:14px;margin-top:10px}
-    @media (max-width:980px){.twocol{grid-template-columns:1fr}}
-    footer{padding:36px 0;color:#cfcfcf;border-top:1px solid rgba(255,255,255,.06)}
-  </style>
+  <!-- Icons -->
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <!-- Fonts and styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&amp;family=Libre+Caslon+Display&amp;family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/js/script.js" defer></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5DCJTC9J7Y"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5DCJTC9J7Y');
+  </script>
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <div class="brand">
-        <img src="assets/img/crest.svg" alt="McDaniel diamond mark">
-        <span>McDaniel Cues</span>
-      </div>
-      <nav>
-        <ul>
-          <li><a href="index.html#home">Heritage</a></li>
-          <li><a href="index.html#gallery">Cues</a></li>
-          <li><a class="active" href="our-story.html">Story</a></li>
-          <li><a href="index.html#waiting">Waiting&nbsp;List</a></li>
-          <li><a href="index.html#contact">Contact</a></li>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="index.html">
+        <span class="wordmark-name">McDANIEL</span>
+        <span class="wordmark-sub">Custom Cues</span>
+        <span class="visually-hidden">, home</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="cues.html">The Cues</a></li>
+          <li><a href="index.html#craft">Craftsmanship</a></li>
+          <li class="nav-split"><a href="our-story.html" aria-current="page">Our Story</a></li>
+          <li><a class="nav-inquire" href="index.html#inquire">Inquiries</a></li>
         </ul>
       </nav>
-      <a class="cta" href="index.html#waiting">Commission</a>
     </div>
   </header>
 
-  <main>
-    <div class="container">
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Our Story</p>
+        <h1>The McDaniel story</h1>
+        <p class="lede">How a Jackson, Tennessee pool player became a respected name in American cue making, and how, after more than a decade away, his work returned to the lathe.</p>
+      </div>
+    </section>
 
-      <h1>Our Story</h1>
-      <p class="lede">A McDaniel cue is not purchased — it is commissioned. What began as one maker’s pursuit of the perfect hit has grown into a lineage of craftsmanship rooted in Jackson, Tennessee.</p>
+    <div class="section">
+      <div class="container story-layout">
+        <article class="story">
 
-      <!-- Origins -->
-      <section class="section">
-        <h2>Early Years</h2>
-        <p>Bill McDaniel grew up around the game of pool. His family owned McDaniel Amusements, a vending company with many pool tables across Bill’s hometown of Jackson, Tennessee. Bill often accompanied his father to service tables and machines; while his father worked, Bill played. He was so small when he started that he stood on pop-bottle crates to reach the table. By the 1960s and early 1970s he was a top local player and a tournament regular.</p>
-        <p>As a competitor, Bill paid close attention to what others were shooting with. He befriended cue makers of the era and owned virtually every type of cue available, yet none fully matched what he was after. Determined to master the craft and build the perfect cue, Bill continued his education, earned a business degree, and—when astigmatism affected his eyesight—turned his focus from playing to making.</p>
-      </section>
+          <section class="chapter" id="early-years" aria-labelledby="ch-1">
+            <span class="chapter-num" aria-hidden="true">I</span>
+            <h2 id="ch-1">Early years</h2>
+            <p>Bill McDaniel grew up around the game of pool. His family owned McDaniel Amusements, a vending company with many pool tables in establishments around Bill’s hometown of Jackson, Tennessee. Bill went along with his father to check on the tables and machines, and while his father worked, Bill played. He was so small when he started that he had to surround the table with pop-bottle boxes to stand on. Before long he was one of the better players in the area and a regular at tournaments such as the famous Johnston City tournaments of the 1960s and early 1970s.<sup class="ref"><a href="#source-1" aria-label="Source 1">1</a></sup></p>
+            <p>As a player, Bill paid close attention to the cues others were using. He became friends with many cue makers of the time and owned virtually every kind of cue available, yet never found one that completely suited him. He continued his education and earned a degree in business, and when astigmatism affected his eyesight to the point that he was no longer as competitive, he decided to combine his business sense, artistic ability, and love for pool. In 1974 he began making cues in Jackson.<sup class="ref"><a href="#source-1" aria-label="Source 1">1</a></sup></p>
+          <figure class="print">
+            <a class="tile is-natural" href="assets/img/royal-st-restored.jpg" data-lightbox="story" data-caption="Bill McDaniel at the lathe, early in his cue-making career.">
+              <img src="assets/img/royal-st-restored-800.jpg"
+                   srcset="assets/img/royal-st-restored-400.jpg 400w, assets/img/royal-st-restored-800.jpg 800w, assets/img/royal-st-restored.jpg 1536w"
+                   sizes="(max-width: 980px) 100vw, 640px"
+                   width="1536" height="1024" loading="lazy" decoding="async"
+                   alt="A young Bill McDaniel standing beside a metal lathe, holding a cue">
+            </a>
+            <figcaption>Bill McDaniel at the lathe, early in his cue-making career.</figcaption>
+          </figure>
+          </section>
 
-      <section class="section">
-        <h2>Mentors, Marks & Methods</h2>
-        <p>Through several phone conversations, George Balabushka offered guidance that helped Bill start in the right direction. Bill later became friends with Tim Scruggs and eventually a partner in Tim’s shop. Early McDaniel cues, inspired by Balabushka’s work, were short-splice four-pointers with veneers and no marks. Soon Bill originated a shark logo and a stylized “MC” logo—both used through most of his career until his retirement in 2005. On request, he also hand-signed special cues.</p>
-        <p>Bill has always favored the classic 5/16-14 piloted joint—just as Balabushka used. In 1993 he invented a shock-absorbing ring placed under stainless-steel joints so the wood doesn’t touch the steel, producing a feel he believes rivals ivory. He also offers a 3/8-11 flat-faced joint in steel, phenolic, and ivory.</p>
-        <p>In 1994 Bill adopted CNC—making him an early adopter among cue makers—and continued refining process and design throughout the late 1990s and early 2000s. Health challenges in the mid-2000s and an opportunity to sell his shop led to a 12-year retirement, though cues never left his thoughts.</p>
-      </section>
-
-      <!-- The Rebirth with photo -->
-      <section class="section">
-        <h2>The Rebirth</h2>
-        <div class="twocol">
-          <div>
-            <p>Chase Channell, a West Virginia native who grew up competing in pool, recognized that the financial upside of becoming a top player wasn’t his path. An entrepreneur from a young age, he became a retail paint and sundries supplier at 18, then chose retail automotive as a career at 20 in Atlanta. He advanced quickly—sales consultant to finance manager, finance director, used car manager, general sales manager—and at 25 was named General Manager of Rick Case Kia Duluth. In 2015 he relocated to Jackson, Tennessee to join Victory Automotive Group as General Manager.</p>
-            <p>Though business took center stage, Chase’s love for cues never faded. He collected widely, always chasing what truly “played” the best—often hitting a single ball with a cue and selling it immediately if it wasn’t right. He knew legendary cue maker Bill McDaniel was from Jackson, but an online search mistakenly suggested Bill had passed away. Eventually Chase learned that another “Bill McDaniel” from Jackson had been confused with the maker.</p>
-            <p>During a live radio remote at the dealership, Chase mentioned that many locals didn’t realize one of the best cue makers in the world lived right there in Jackson. He asked listeners for an introduction. As luck had it, a local called in—Bill would meet for lunch at Logan’s. On <strong>December 14, 2016</strong>, Bill and Chase met for the first time and immediately struck up a friendship over cues and the game of billiards. Over the next few years they played one-pocket, shared dinners and laughs, and kept discussing what makes a cue a true “billiard instrument.”</p>
-            <p>Chase had grown up woodworking with his grandfather, Harry Kepner, a wood pattern maker for the Kelly Foundry in Elkins, WV for over 50 years. Curiosity for the perfect cue, a passion for woodworking, and a friendship with a master maker proved the perfect recipe to return to building. In the fall of 2019 they purchased their first lathe and began the quest to bring the best cues in the world back to the billiard community.</p>
-            <p>Much of that journey is shared in the Facebook group <em>Bill McDaniel Custom Cue</em>, moderated by Bill and Chase. We invite you to follow along there—and here on <strong>mcdanielcues.com</strong>.</p>
-          </div>
-          <aside class="panel">
-            <figure>
-              <img src="assets/img/bill-chase-first-meeting.jpg" alt="Bill McDaniel and Chase Channell — first meeting">
-              <figcaption>Bill &amp; Chase — first meeting, Logan’s (Jackson, TN), December 14, 2016.</figcaption>
+          <section class="chapter" id="mentors" aria-labelledby="ch-2">
+            <span class="chapter-num" aria-hidden="true">II</span>
+            <h2 id="ch-2">Marks &amp; methods</h2>
+            <p>Bill got to know George Balabushka through several phone conversations, and George gave him advice that helped him start in the right direction. Bill’s early cues were inspired by Balabushka’s work, and he kept refining his designs from then on.<sup class="ref"><a href="#source-1" aria-label="Source 1">1</a></sup></p>
+            <p>Bill’s very early cues, mostly four-point short-spliced cues with veneers, carried no marks. He soon began engraving a shark logo on the butt cap when an owner asked for one, and he hand-signed a few cues for customers. By the early 1990s every McDaniel cue was marked with an engraved stylized shark on the butt cap. By the mid-1990s a stylized “MC” logo had taken its place, and in 1996 Bill began molding the shark logo into his bumpers.<sup class="ref"><a href="#source-1" aria-label="Source 1">1</a></sup></p>
+            <p>From his first cues, Bill used the 5/16-14 joint that Balabushka used. In 1993 he added a shock-absorbing ring of his own design beneath the stainless-steel joint, so the wood never touches the steel; Bill believes it feels more like an ivory joint, and it is more durable. In 1997 he began using a ferrule material he formulated and designed himself.<sup class="ref"><a href="#source-1" aria-label="Source 1">1</a></sup></p>
+            <p>In 1994 Bill brought CNC machining into his shop. In time the shop had true fourth-axis machining capability, able to cut virtually any inlay or inlaid point a customer wanted.<sup class="ref"><a href="#source-1" aria-label="Source 1">1</a></sup></p>
+            <p>Bill later became friends with Tim Scruggs, eventually becoming a partner in Tim’s shop,<sup class="ref"><a href="#source-1" aria-label="Source 1">1</a></sup> a partnership that lasted until Tim’s death in 2015.<sup class="ref"><a href="#source-2" aria-label="Source 2">2</a></sup> Black Boar Industries credits Tim and Bill with the blanks for its first ten cues, made in 1988, which it describes as a team endeavor led by Tony Sciannella Sr.<sup class="ref"><a href="#source-3" aria-label="Source 3">3</a></sup></p>
+            <figure class="print figure-narrow">
+              <a class="tile is-natural" href="assets/img/tim-scruggs-and-bill.jpg" data-lightbox="story" data-caption="Tim Scruggs and Bill McDaniel.">
+                <img src="assets/img/tim-scruggs-and-bill-800.jpg"
+                     srcset="assets/img/tim-scruggs-and-bill-400.jpg 400w, assets/img/tim-scruggs-and-bill.jpg 600w"
+                     sizes="(max-width: 680px) 100vw, 600px"
+                     width="600" height="469" loading="lazy" decoding="async"
+                     alt="Tim Scruggs and Bill McDaniel shaking hands in front of a cue display banner">
+              </a>
+              <figcaption>Tim Scruggs and Bill McDaniel.</figcaption>
             </figure>
-          </aside>
-        </div>
-      </section>
+            <figure class="pull-quote pull-quote-inline">
+              <blockquote><p>“I build cues to be played&nbsp;— and to be treasured.”</p></blockquote>
+              <figcaption>Bill McDaniel</figcaption>
+            </figure>
+          </section>
 
-      <div class="section" style="margin-top:24px">
-        <a class="cta" href="index.html#waiting">Join the Waiting List</a>
+          <section class="chapter" id="world-stage" aria-labelledby="ch-3">
+            <span class="chapter-num" aria-hidden="true">III</span>
+            <h2 id="ch-3">On screen and on the world stage</h2>
+            <p>Bill built the cue for <em>The Baltimore Bullet</em>, the 1980 billiards film. It was made for the production itself.</p>
+          <figure class="print figure-narrow figure-portrait">
+            <a class="tile is-natural" href="assets/img/baltimore-bullet-cue-lg.jpg" data-lightbox="story" data-caption="The cue Bill built for The Baltimore Bullet (1980).">
+              <img src="assets/img/baltimore-bullet-cue-800.jpg"
+                   srcset="assets/img/baltimore-bullet-cue-400.jpg 400w, assets/img/baltimore-bullet-cue-800.jpg 800w, assets/img/baltimore-bullet-cue-lg.jpg 1083w"
+                   sizes="(max-width: 480px) 100vw, 400px"
+                   width="1386" height="2048" loading="lazy" decoding="async"
+                   alt="Archival photograph of a man in a short-sleeved shirt posing with the cue held upright, a cue case leaning against the wall behind him">
+            </a>
+            <figcaption>The cue Bill built for <em>The Baltimore Bullet</em> (1980).</figcaption>
+          </figure>
+            <p>In 1999, Nick Varner won the WPA World 9-Ball Championship in Alicante, Spain,<sup class="ref"><a href="#source-4" aria-label="Source 4">4</a></sup> playing a McDaniel cue.</p>
+          <figure class="print">
+            <a class="tile is-natural" href="assets/img/bill-nick-varner-1999.jpg" data-lightbox="story" data-caption="Bill McDaniel with Nick Varner and the match cue, Spain, 1999.">
+              <img src="assets/img/bill-nick-varner-1999-800.jpg"
+                   srcset="assets/img/bill-nick-varner-1999-400.jpg 400w, assets/img/bill-nick-varner-1999-800.jpg 800w, assets/img/bill-nick-varner-1999.jpg 1600w"
+                   sizes="(max-width: 980px) 100vw, 640px"
+                   width="1600" height="1053" loading="lazy" decoding="async"
+                   alt="Bill McDaniel and Nick Varner standing together outdoors, holding a cue between them">
+            </a>
+            <figcaption>Bill McDaniel with Nick Varner and the match cue, Spain, 1999.</figcaption>
+          </figure>
+          </section>
+
+          <section class="chapter" id="retirement" aria-labelledby="ch-4">
+            <span class="chapter-num" aria-hidden="true">IV</span>
+            <h2 id="ch-4">Retirement</h2>
+            <p>Health challenges in the mid-2000s and an opportunity to sell his shop led Bill to retire. More than a decade passed, but cues never left his thoughts.</p>
+          </section>
+
+          <section class="chapter" id="rebirth" aria-labelledby="ch-5">
+            <span class="chapter-num" aria-hidden="true">V</span>
+            <h2 id="ch-5">The rebirth</h2>
+            <p>Chase Channell, a West Virginia native who grew up competing in pool, recognized early that the life of a top player wasn’t his path. An entrepreneur from a young age, he built a career in retail automotive management that brought him to Jackson, Tennessee, in 2015.</p>
+          <figure class="figure-small">
+            <a class="tile is-natural" href="assets/img/chase-at-the-table-800.jpg" data-lightbox="story" data-caption="Chase Channell at the table.">
+              <img src="assets/img/chase-at-the-table-800.jpg"
+                   srcset="assets/img/chase-at-the-table-400.jpg 400w, assets/img/chase-at-the-table-800.jpg 736w"
+                   sizes="(max-width: 560px) 100vw, 480px"
+                   width="736" height="552" loading="lazy" decoding="async"
+                   alt="Black-and-white photograph of Chase Channell down on a shot at a pool table, lining up the cue ball">
+            </a>
+            <figcaption>Chase Channell at the table.</figcaption>
+          </figure>
+            <p>Though business took center stage, Chase’s love for cues never faded. He collected widely, always chasing what truly “played” the best, often hitting a single ball with a cue and selling it immediately if it wasn’t right. He knew that cue maker Bill McDaniel was from Jackson, but an online search mistakenly suggested Bill had passed away. Eventually Chase learned that another Bill McDaniel from Jackson had been confused with the cue maker.</p>
+            <p>During a live radio remote at the dealership where he worked, Chase mentioned that many locals didn’t realize one of the best cue makers in the world lived right there in Jackson, and he asked listeners for an introduction. As luck had it, a local called in: Bill would meet for lunch at Logan’s. On December 14, 2016, Bill and Chase met for the first time and immediately struck up a friendship over cues and the game of billiards. Over the next few years they played one-pocket, shared dinners and laughs, and kept discussing what makes a cue a true “billiard instrument.”</p>
+          <figure class="figure-portrait">
+            <a class="tile is-natural" href="assets/img/bill-chase-first-meeting-lg.jpg" data-lightbox="story" data-caption="Bill and Chase at their first meeting, Logan’s, Jackson, Tennessee, December 14, 2016.">
+              <img src="assets/img/bill-chase-first-meeting-800.jpg"
+                   srcset="assets/img/bill-chase-first-meeting-400.jpg 400w, assets/img/bill-chase-first-meeting-800.jpg 800w, assets/img/bill-chase-first-meeting-lg.jpg 1200w"
+                   sizes="(max-width: 480px) 100vw, 420px"
+                   width="2448" height="3264" loading="lazy" decoding="async"
+                   alt="Bill McDaniel and Chase Channell standing together in a restaurant">
+            </a>
+            <figcaption>Bill and Chase at their first meeting, Logan’s, Jackson, Tennessee, December 14, 2016.</figcaption>
+          </figure>
+            <p>Chase had grown up woodworking with his grandfather, Harry Kepner, a wood pattern maker for the Kelly Foundry in Elkins, West Virginia, for more than 50 years.</p>
+          <figure>
+            <a class="tile is-natural" href="assets/img/kelly-foundry-pattern-dept-lg.jpg" data-lightbox="story" data-caption="Chase outside the now-closed Kelly Foundry &amp; Machine Co. pattern department in Elkins, West Virginia, where his grandfather worked.">
+              <img src="assets/img/kelly-foundry-pattern-dept-800.jpg"
+                   srcset="assets/img/kelly-foundry-pattern-dept-400.jpg 400w, assets/img/kelly-foundry-pattern-dept-800.jpg 800w, assets/img/kelly-foundry-pattern-dept-lg.jpg 1600w"
+                   sizes="(max-width: 980px) 100vw, 800px"
+                   width="1600" height="1200" loading="lazy" decoding="async"
+                   alt="Chase Channell standing outside a weathered brick building with a painted sign reading Kelly Foundry and Machine Co. Pattern Dept.">
+            </a>
+            <figcaption>Chase outside the now-closed Kelly Foundry &amp; Machine Co. pattern department in Elkins, West Virginia, where his grandfather worked.</figcaption>
+          </figure>
+            <p>Curiosity about the perfect cue, a passion for woodworking, and a friendship with a master maker proved the right combination. In the fall of 2019, Bill and Chase purchased their first lathe and began the work of bringing McDaniel cues back to the billiard community.</p>
+          <figure>
+            <a class="tile is-natural" href="assets/img/first-lathe-st-louis-lg.jpg" data-lightbox="story" data-caption="Chase and Bill with their first lathe, bought in St. Louis.">
+              <img src="assets/img/first-lathe-st-louis-800.jpg"
+                   srcset="assets/img/first-lathe-st-louis-400.jpg 400w, assets/img/first-lathe-st-louis-800.jpg 800w, assets/img/first-lathe-st-louis-lg.jpg 1600w"
+                   sizes="(max-width: 980px) 100vw, 800px"
+                   width="1600" height="1200" loading="lazy" decoding="async"
+                   alt="Chase Channell and Bill McDaniel standing beside a metal lathe strapped to a flatbed trailer in a parking lot">
+            </a>
+            <figcaption>Chase and Bill with their first lathe, bought in St. Louis.</figcaption>
+          </figure>
+          </section>
+
+          <section class="chapter" id="today" aria-labelledby="ch-6">
+            <span class="chapter-num" aria-hidden="true">VI</span>
+            <h2 id="ch-6">The next chapter</h2>
+            <p>Since 2019, Bill and Chase have invested in equipment, in the shop, and in the patient work of bringing McDaniel cues back to the standard the name has always represented. New work is progressing in Jackson.</p>
+            <div class="figure-pair">
+          <figure>
+            <a class="tile" href="assets/img/bill-at-the-lathe-lg.jpg" data-lightbox="story" data-caption="Bill McDaniel at the lathe.">
+              <img src="assets/img/bill-at-the-lathe-800.jpg"
+                   srcset="assets/img/bill-at-the-lathe-400.jpg 400w, assets/img/bill-at-the-lathe-800.jpg 800w, assets/img/bill-at-the-lathe-lg.jpg 1280w"
+                   sizes="(max-width: 560px) 100vw, 400px"
+                   width="1280" height="1600" loading="lazy" decoding="async"
+                   alt="Bill McDaniel working at a metal lathe, with a wooden part held in the chuck">
+            </a>
+            <figcaption>Bill McDaniel at the lathe.</figcaption>
+          </figure>
+          <figure>
+            <a class="tile" href="assets/img/bill-chase-shop-lg.jpg" data-lightbox="story" data-caption="Bill and Chase at the workbench.">
+              <img src="assets/img/bill-chase-shop-800.jpg"
+                   srcset="assets/img/bill-chase-shop-400.jpg 400w, assets/img/bill-chase-shop-800.jpg 800w, assets/img/bill-chase-shop-lg.jpg 1200w"
+                   sizes="(max-width: 560px) 100vw, 400px"
+                   width="1536" height="2048" loading="lazy" decoding="async"
+                   alt="Bill McDaniel and Chase Channell seated by a workbench, Bill examining a small part, with a CNC machine behind them">
+            </a>
+            <figcaption>Bill and Chase at the workbench.</figcaption>
+          </figure>
+            </div>
+            <p>Production will remain deliberately limited, and potential availability is discussed individually with collectors and players.</p>
+            <p>Much of the journey is shared in the Facebook group <a href="https://www.facebook.com/groups/mcdanielcue" target="_blank" rel="noopener">Bill McDaniel Custom Cue<span class="visually-hidden"> (opens in a new tab)</span></a>, moderated by Bill and Chase. We invite you to follow along there.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="index.html#inquire">Collector Inquiries</a>
+              <a class="btn btn-secondary" href="cues.html">Explore the Cues</a>
+            </div>
+          </section>
+
+          <section class="sources" id="sources" aria-labelledby="sources-title">
+            <h2 id="sources-title">Sources</h2>
+            <ol>
+              <li id="source-1">Brad Simpson, <cite>Blue Book of Pool Cues</cite> (Blue Book Publications), entry “Bill McDaniel Cues,” page 318:
+                <blockquote>“Maker of pool cues from 1974 to present in Jackson, Tennessee.” … “Bill later became friends with Tim Scruggs, eventually becoming a partner in Tim’s shop.”</blockquote></li>
+              <li id="source-2">International Cuemakers Association, <a href="https://www.internationalcuemakers.com/hall-of-fame/" target="_blank" rel="noopener">Hall of Fame<span class="visually-hidden"> (opens in a new tab)</span></a>, Tim Scruggs (inducted 2017):
+                <blockquote>“Tim passed away in June of 2015.”</blockquote></li>
+              <li id="source-3">Black Boar Industries, “The Evolution of the Boar,” <a href="https://blackboarind.com/evolution" target="_blank" rel="noopener">blackboarind.com<span class="visually-hidden"> (opens in a new tab)</span></a>, as of December 2026:
+                <blockquote>“The very first set of 10 cues made in 1988 with the Black Boar name and logo were a very much a team endeavor. These cues featured Szamboti style with a Black Boar twist. Tony, Sr. acted as ringleader. Solid hitting cues, Tim Scruggs and Bill McDaniels were responsible for the blanks.”</blockquote></li>
+              <li id="source-4">Nick Varner, “About Nick,” <a href="https://nickvarner.com/pages/about-nick" target="_blank" rel="noopener">nickvarner.com<span class="visually-hidden"> (opens in a new tab)</span></a>, on his 1999 season:
+                <blockquote>“Nick closed out the year by winning the WPA World 9-ball Championship in Alicante, Spain.”</blockquote></li>
+            </ol>
+          </section>
+
+        </article>
+
+        <aside class="timeline" aria-labelledby="timeline-title">
+          <h2 id="timeline-title">At a glance</h2>
+          <ol>
+            <li><span class="when">1960s – early ’70s</span>Tournament player, a regular at events such as the Johnston City tournaments.</li>
+            <li><span class="when">1974</span>Begins making cues in Jackson, Tennessee.</li>
+            <li><span class="when">1980</span>Builds the cue for the film <em>The Baltimore Bullet</em>.</li>
+            <li><span class="when">1993</span>Develops a shock-absorbing ring for stainless-steel joints.</li>
+            <li><span class="when">1994</span>Brings CNC machining into the shop.</li>
+            <li><span class="when">1999</span>Nick Varner wins the WPA World 9-Ball Championship with a McDaniel cue.</li>
+            <li><span class="when">Mid-2000s</span>Retires from cue making.</li>
+            <li><span class="when">2016</span>Meets Chase Channell.</li>
+            <li><span class="when">2019</span>Returns to the workshop with Chase.</li>
+          </ol>
+        </aside>
       </div>
     </div>
   </main>
 
-  <footer>
-  <div class="footer-container">
-    <div class="footer-left">
-      <img src="assets/img/mc-logo.png" alt="MC Logo" class="footer-logo">
-      <span class="brand">McDaniel Billiards &amp; Classic Cues LLC</span>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="wordmark wordmark-left" href="index.html">
+          <span class="wordmark-name">McDANIEL</span>
+          <span class="wordmark-sub">Custom Cues</span>
+          <span class="visually-hidden">, home</span>
+        </a>
+        <p class="footer-tagline">When Only the Best Will Do</p>
+        <p class="footer-note">Custom cues by master cue maker Bill McDaniel, made in Jackson, Tennessee.</p>
+      </div>
+      <nav class="footer-col" aria-label="Footer">
+        <h2 class="footer-heading">Explore</h2>
+        <ul>
+          <li><a href="cues.html">The Cues</a></li>
+          <li><a href="index.html#craft">Craftsmanship</a></li>
+          <li><a href="our-story.html">Our Story</a></li>
+          <li><a href="index.html#inquire">Collector Inquiries</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h2 class="footer-heading">Contact</h2>
+        <address>
+          2000 N Highland Ave<br>
+          Jackson, TN 38305<br>
+          <a href="tel:+17312349797">(731) 234-9797</a><br>
+          <a href="mailto:chase@mcdanielcues.com">chase@mcdanielcues.com</a>
+        </address>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-heading">Community</h2>
+        <p>Follow the work in the <a href="https://www.facebook.com/groups/mcdanielcue" target="_blank" rel="noopener">Bill McDaniel Custom Cue<span class="visually-hidden"> (opens in a new tab)</span></a> group on Facebook.</p>
+      </div>
     </div>
-    <div class="footer-right">
-      <p>2000 N Highland Ave, Jackson, TN 38305</p>
-      <p><a href="tel:+17312349797">(731) 234-9797</a></p>
-      <p><a href="mailto:chase@mcdanielcues.com">chase@mcdanielcues.com</a></p>
-      <p class="copyright">© McDaniel Billiards &amp; Classic Cues LLC • All Rights Reserved</p>
+    <div class="container">
+      <div class="footer-base">
+        <p>© <span data-year>2026</span> McDaniel Billiards &amp; Classic Cues LLC. All rights reserved.</p>
+        <p><a href="privacy.html">Privacy</a></p>
+      </div>
     </div>
-  </div>
-</footer>
-
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  </footer>
 </body>
 </html>
-
-

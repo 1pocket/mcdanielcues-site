@@ -1,2 +1,53 @@
+# Netlify configuration for mcdanielcues.com
+# Static site: no build command. Netlify publishes this folder as-is.
 [build]
-publish = "mcdaniel-billiards-v15"  # or "/" if you later flatten to root
+  publish = "mcdaniel-billiards-v15"
+
+# ---------------------------------------------------------------------------
+# Permanent (301) redirects for retired pages, so old links and bookmarks
+# land somewhere useful instead of a 404.
+# ---------------------------------------------------------------------------
+
+# The former release page and anything beneath it -> The Cues
+[[redirects]]
+  from = "/drops"
+  to = "/cues"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/drops/*"
+  to = "/cues"
+  status = 301
+  force = true
+
+# The former Stories page was merged into Our Story
+[[redirects]]
+  from = "/stories"
+  to = "/our-story"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stories.html"
+  to = "/our-story"
+  status = 301
+  force = true
+
+# The old one-line thank-you stub; the real thank-you page lives at /thanks/
+[[redirects]]
+  from = "/thanks.html"
+  to = "/thanks/"
+  status = 301
+  force = true
+
+# ---------------------------------------------------------------------------
+# Basic security headers for every page
+# ---------------------------------------------------------------------------
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
