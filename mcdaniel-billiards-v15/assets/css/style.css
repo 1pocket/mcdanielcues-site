@@ -656,13 +656,6 @@ figcaption {
 .person-body p { max-width: 36rem; }
 .person-body .link-arrow { margin-top: 2rem; }
 
-/* The partner card is smaller and set to the right, so Bill leads */
-.person-partner {
-  grid-template-columns: minmax(0, 3fr) minmax(0, 7fr);
-  max-width: 920px;
-  margin-left: auto;
-}
-
 /* Bill and Chase at the collectors show: two photos side by side, sized in
    proportion to their shapes (5:4 and 2:3) so they stand at the same height */
 .people-together {
@@ -676,9 +669,7 @@ figcaption {
 .people-together .is-tall { flex: 0.6667 1 0; }
 
 @media (max-width: 760px) {
-  .person,
-  .person-partner { grid-template-columns: minmax(0, 1fr); gap: 28px; }
-  .person-partner .person-photo { max-width: 260px; }
+  .person { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .people-together { flex-direction: column; gap: 2.25rem; }
   .people-together .is-wide,
   .people-together .is-tall { flex: none; width: 100%; }
